@@ -13,7 +13,7 @@ ARG BUILD_REPOSITORY
 # Version of the Gitea release artifacts to download. This is used for the
 # release URLs and defaults to the bundled Gitea version, so the build works
 # even when BUILD_VERSION (the add-on version) is not passed explicitly.
-ARG GITEA_VERSION=1.27.2
+ARG GITEA_VERSION=28.4.0
 
 # Gitea resolves its actual configuration from the "custom" directory. By
 # default that directory sits next to the gitea binary; the GITEA_CUSTOM
