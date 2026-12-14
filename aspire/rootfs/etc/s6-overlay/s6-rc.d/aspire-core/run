@@ -23,5 +23,5 @@ for file in "${config_source}"/*; do
     chmod 644 "${config_dest}/${name}"
 done
 
-bashio::log.debug "Aspire Dashboard build marker: aspire-build-v2-icu"
+bashio::log.debug "Aspire Dashboard build marker: aspire-build-v3-dashboard-17.0.1"
 exec /app/Aspire.Dashboard

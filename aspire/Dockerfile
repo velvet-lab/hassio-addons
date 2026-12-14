@@ -1,5 +1,5 @@
 ARG BUILD_FROM
-FROM mcr.microsoft.com/dotnet/aspire-dashboard:13 AS aspire-dashboard
+FROM mcr.microsoft.com/aspire/dashboard:17.0.1 AS aspire-dashboard
 
 FROM ${BUILD_FROM:-ghcr.io/home-assistant/amd64-base-debian:trixie}
 

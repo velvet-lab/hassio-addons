@@ -1,6 +1,6 @@
 # Home Assistant Community Add-on: Aspire Dashboard
 
-This add-on bundles **Aspire Dashboard 13.6.0**. The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
+This add-on bundles **Aspire Dashboard 17.0.1**. The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
 
 ## Installation
 
