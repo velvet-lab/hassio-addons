@@ -13,7 +13,7 @@ ARG BUILD_REPOSITORY
 # Version of the Obot image to bundle. This is the image tag referenced by the
 # generated Docker tunnel command in the Obot UI and must match the running
 # Obot server version.
-ARG OBOT_VERSION=v0.27.0
+ARG OBOT_VERSION=v0.29.1
 
 # Set some Environment Variables
 ENV DEBIAN_FRONTEND=noninteractive

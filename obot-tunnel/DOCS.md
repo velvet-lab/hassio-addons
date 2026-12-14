@@ -1,6 +1,6 @@
 # Home Assistant Community Add-on: Obot Tunnel
 
-This add-on bundles **Obot v0.27.0** (tunnel client). The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
+This add-on bundles **Obot v0.29.1** (tunnel client). The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
 
 ## Installation
 
