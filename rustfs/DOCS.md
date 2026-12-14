@@ -58,6 +58,22 @@ The `log_level` option controls the level of log output by the add-on and by the
 
 Please note that each level automatically includes log messages from a more severe level, e.g., `debug` also shows `info` messages. By default, the `log_level` is set to `info`, which is the recommended setting unless you are troubleshooting.
 
+## Creating an access key for a user
+
+RustFS 1.0.7 currently has a [console issue](https://github.com/rustfs/rustfs/issues/9362) when creating access keys for existing users. The add-on includes a helper that uses the RustFS Admin API and lets RustFS generate the access-key and secret-key pair:
+
+```bash
+/scripts/create-accesskey.sh <target-user>
+```
+
+Run the command inside the add-on container, for example from the Home Assistant host:
+
+```bash
+docker exec addon_rustfs /scripts/create-accesskey.sh alice
+```
+
+The command signs the request with the add-on's configured `access_key` and `secret_key`, creates a service account owned by the requested IAM user, and prints the generated credentials. Store the secret securely because it is sensitive and can grant the user's effective permissions.
+
 ## Data folder
 
 The add-on will store most of its data in the `/data/rustfs` folder. Please ensure this is included in your backup.

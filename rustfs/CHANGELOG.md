@@ -1,3 +1,21 @@
+## 0.3.0
+
+### Add-on
+
+- Add `/scripts/create-accesskey.sh` as a workaround for [RustFS #9362](https://github.com/rustfs/rustfs/issues/9362), which prevents creating service-account access keys for other existing users through the console
+- Validate requests, safely encode the target user, report HTTP errors, and pretty-print generated credentials
+- Install `jq` for JSON handling and allow execution through the AppArmor profile
+
+### RustFS
+
+- Bundled RustFS version: **1.0.7**
+- No product change in this release.
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled RustFS version.
+> This release bundles RustFS 1.0.7.
+
 ## 0.2.2
 
 ### Add-on

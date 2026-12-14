@@ -35,6 +35,7 @@ profile rustfs flags=(attach_disconnected,mediate_deleted) {
   /bin/** ix,
   /usr/bin/** ix,
   /usr/lib/bashio/** ix,
+  /scripts/** rix,
   /etc/s6/** rix,
   /run/s6/** rix,
   /etc/services.d/** rwix,
