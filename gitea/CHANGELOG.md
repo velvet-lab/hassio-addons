@@ -1,3 +1,21 @@
+## 0.1.4
+
+### Add-on
+
+- Update the bundled Gitea binary to 28.4.0 (was 1.27.2)
+- Adapt to Gitea's new 28.x version series while retaining the download server's version format without the `v` prefix
+- Update the Gitea startup build marker
+
+### Gitea
+
+- Bundled Gitea version: **28.4.0**
+- For detailed release notes, see the official [Gitea blog and changelog](https://blog.gitea.com/).
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled Gitea version.
+> This release bundles Gitea 28.4.0.
+
 ## 0.1.3
 
 ### Add-on

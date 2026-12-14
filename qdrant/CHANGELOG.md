@@ -1,3 +1,20 @@
+## 0.1.2
+
+### Add-on
+
+- Update the bundled Qdrant binary to 1.20.3 (was 1.19.0)
+- Update the Qdrant startup build marker
+
+### Qdrant
+
+- Bundled Qdrant version: **1.20.3**
+- For detailed release notes, see the official [Qdrant 1.20.3 release](https://github.com/qdrant/qdrant/releases/tag/v1.20.3).
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled Qdrant version.
+> This release bundles Qdrant 1.20.3.
+
 ## 0.1.1
 
 ### Add-on

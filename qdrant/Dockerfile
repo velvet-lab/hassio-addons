@@ -13,7 +13,7 @@ ARG BUILD_REPOSITORY
 # Version of the Qdrant release artifacts to download. This is used for the
 # release URLs and defaults to the bundled Qdrant version, so the build works
 # even when BUILD_VERSION (the add-on version) is not passed explicitly.
-ARG QDRANT_VERSION=1.19.0
+ARG QDRANT_VERSION=1.20.3
 
 # Set some Environment Variables
 ENV DEBIAN_FRONTEND=noninteractive

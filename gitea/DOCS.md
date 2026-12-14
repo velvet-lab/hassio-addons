@@ -1,6 +1,6 @@
 # Home Assistant Community Add-on: Gitea
 
-This add-on bundles **Gitea 1.27.2**. The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
+This add-on bundles **Gitea 28.4.0**. The add-on version is independent of the bundled application version and follows semantic versioning (see the [CHANGELOG](CHANGELOG.md)).
 
 ## Installation
 

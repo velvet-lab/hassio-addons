@@ -1,7 +1,7 @@
 ---
-name: Aspire Dashboard
-version: 0.1.4
-stage: stable
+name: Aspire Dashboard (experimental)
+version: 0.1.5
+stage: experimental
 slug: aspire
 description: >-
   Aspire Dashboard is a standalone observability dashboard for OpenTelemetry logs, traces, and metrics

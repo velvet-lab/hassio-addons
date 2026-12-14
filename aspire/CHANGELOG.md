@@ -1,3 +1,21 @@
+## 0.1.5
+
+### Add-on
+
+- Update the bundled Aspire Dashboard binary to 17.0.1 (was 13.6.0)
+- Switch to the current official image repository `mcr.microsoft.com/aspire/dashboard`
+- Update the Aspire Dashboard startup build markers
+
+### Aspire Dashboard
+
+- Bundled Aspire Dashboard version: **17.0.1**
+- For detailed release notes, see the official [Aspire releases](https://github.com/dotnet/aspire/releases).
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled Aspire Dashboard version.
+> This release bundles Aspire Dashboard 17.0.1.
+
 ## 0.1.4
 
 ### Add-on

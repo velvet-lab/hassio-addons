@@ -1,7 +1,7 @@
 ---
-name: Qdrant
-version: 0.1.1
-stage: stable
+name: Qdrant (experimental)
+version: 0.1.2
+stage: experimental
 slug: qdrant
 description: >-
   Qdrant is a high-performance, open source vector search engine and database

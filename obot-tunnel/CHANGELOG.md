@@ -1,3 +1,21 @@
+## 0.1.1
+
+### Add-on
+
+- Update the bundled Obot tunnel client to v0.29.1 (was v0.27.0)
+- Update the Obot Tunnel startup build marker
+
+### Obot
+
+- Bundled Obot version: **v0.29.1**
+- Obot v0.29.1 fixes vMCP tool-call routing across replicas and notification-stream reconnection after expired or pruned event history.
+- For detailed release notes, see the official [Obot v0.29.1 release](https://github.com/obot-platform/obot/releases/tag/v0.29.1).
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled Obot version.
+> This release bundles Obot v0.29.1.
+
 ## 0.1.0
 
 ### Add-on
