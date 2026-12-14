@@ -1,3 +1,20 @@
+## 0.2.2
+
+### Add-on
+
+- Update the bundled RustFS binary to 1.0.7 (was 1.0.1)
+- Update the RustFS startup build marker
+
+### RustFS
+
+- Bundled RustFS version: **1.0.7**
+- RustFS 1.0.7 contains scanner, storage recovery, S3, and startup fixes; see the [official RustFS release](https://github.com/rustfs/rustfs/releases/tag/1.0.7) and [changelog](https://github.com/rustfs/rustfs/blob/main/CHANGELOG.md) for details.
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled RustFS version.
+> This release bundles RustFS 1.0.7.
+
 ## 0.2.1
 
 ### Add-on
