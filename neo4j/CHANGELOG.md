@@ -1,3 +1,21 @@
+## 0.4.3
+
+### Add-on
+
+- Update the bundled Neo4j Community Edition binary to 2026.11.0 (was 2026.09.0)
+- Update the Neo4j startup build marker
+
+### Neo4j
+
+- Bundled Neo4j version: **2026.11.0**
+- Neo4j 2026.11.0 is available as the Community Edition Linux tarball. The matching APOC Core plugin for 2026.11.0 is also available.
+- See the [Neo4j release notes](https://neo4j.com/release-notes/) for details.
+
+---
+> [!NOTE]
+> The add-on uses semantic versioning and is independent of the bundled Neo4j version.
+> This release bundles Neo4j 2026.11.0.
+
 ## 0.4.2
 
 ### Add-on
