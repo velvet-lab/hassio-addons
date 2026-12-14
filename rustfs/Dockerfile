@@ -23,7 +23,8 @@ COPY rootfs /
 # Corrects permissions for s6
 RUN if [ -d /etc/cont-init.d ]; then chmod -R 755 /etc/cont-init.d; fi && \
     if [ -d /etc/s6-overlay/s6-rc.d ]; then chmod -R 755 /etc/s6-overlay/s6-rc.d; fi && \
-    if [ -f /entrypoint.sh ]; then chmod 755 /entrypoint.sh; fi
+    if [ -f /entrypoint.sh ]; then chmod 755 /entrypoint.sh; fi && \
+    chmod 755 /scripts/create-accesskey.sh
 
 # Set Workdir
 WORKDIR /tmp
@@ -36,6 +37,7 @@ RUN set -x \
         curl \
         gettext-base \
         icu-devtools \
+        jq \
         unzip \
     && if [ "${BUILD_ARCH}" = "amd64" ]; then \
             ARTIFACT_URL="https://github.com/rustfs/rustfs/releases/download/${RUSTFS_VERSION}/rustfs-linux-x86_64-musl-v${RUSTFS_VERSION}.zip"; \
