@@ -34,5 +34,5 @@ done
 cd /opt/qdrant || exit 1
 
 # shellcheck disable=SC2153  # APP_CONFIG_DEST is a container-env var
-bashio::log.debug "Qdrant build marker: qdrant-build-v7-config"
+bashio::log.debug "Qdrant build marker: qdrant-build-v8-qdrant-1.20.3"
 exec /opt/qdrant/qdrant --config-path "${config_dest}/production.yaml"
